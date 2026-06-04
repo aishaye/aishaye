@@ -1,9 +1,9 @@
 ## Hey!
 
 I am Aisha
-Product Manager
-Minerva University'2027
-Based in San Francisco, CA
+Product Manager. 
+Minerva University'2027. 
+Based in San Francisco, CA. 
 My background is in marketing, finance, business projects, and product operations, but I’m now building more technical fluency through vibecoding projects. 
 
 ## What I've worked on in the past
